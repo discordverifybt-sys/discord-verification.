@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Discord - Verificação de Segurança</title>
+    <style>
+        body { background-color: #2f3136; color: white; font-family: sans-serif; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; margin: 0; }
+        .loader { border: 4px solid #f3f3f3; border-top: 4px solid #5865F2; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        h1 { margin-top: 20px; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <div class="loader"></div>
+    <h1>Sua conta está sendo verificada...</h1>
+    <p>Não feche esta aba. Isso pode levar alguns minutos.</p>
+
+    <script>
+        // O "ESTRAGO" DO ROTEIRO:
+        // 1. O script tenta capturar informações básicas (IP/Navegador)
+        // 2. O vilão usa um loop infinito para "congelar" a aba da vítima
+        
+        console.log("Iniciando verificação de segurança...");
+
+        // Simulando o travamento (Loop Infinito de Alertas)
+        // No filme, isso faz com que a vítima não consiga fechar a aba
+        while(true) {
+            alert("ERRO DE SEGURANÇA DETECTADO! Sua conta será suspensa. Clique em OK para tentar recuperar.");
+            // Esse comando acima trava o navegador em um ciclo infinito
+        }
+    </script>
+</body>
+</html>
